@@ -1,0 +1,133 @@
+{
+  "users": [
+    {
+      "id": 1774973504350,
+      "email": "moremansi1707@gmail.com",
+      "password": "$2b$10$Yozl3IfQXQjCN9QLP68bOe4NW9YCttUQyxAy8t2/PlU7P3DmJOOBi"
+    },
+    {
+      "id": 1774974875927,
+      "email": "moremansi1708@gmail.com",
+      "password": "$2b$10$PA5T/Mq01SGDXYOLZe.Ra.lTSZ8xhrXIFIBcau4MbDfOfUEy0YRSu"
+    },
+    {
+      "id": 1774988214102,
+      "email": "shalu@gmail.com",
+      "password": "$2b$10$/OCJShLC9.7BkB5RLGnh/eVmidXUy6LJ0FF59iWg3/7uYUC.cbKSK"
+    }
+  ],
+  "entries": [
+    {
+      "id": 1774974390598,
+      "userId": 1774973504350,
+      "text": "m feeling pressured rn cuz of presentations hackathones exams etc",
+      "timestamp": "2026-03-31T16:26:30.598Z",
+      "emotion": "neutral",
+      "intensity": 5,
+      "burnout_score": 30,
+      "suggestions": [
+        "Take a deep breath",
+        "Go for a short walk"
+      ],
+      "summary": "I couldn't process this entry right now, but stay mindful."
+    },
+    {
+      "id": 1774975116143,
+      "userId": 1774973504350,
+      "text": "m feeling good today",
+      "timestamp": "2026-03-31T16:38:36.143Z",
+      "emotion": "neutral",
+      "intensity": 5,
+      "burnout_score": 30,
+      "suggestions": [
+        "Take a deep breath",
+        "Go for a short walk"
+      ],
+      "summary": "I couldn't process this entry right now, but stay mindful."
+    },
+    {
+      "id": 1774987699262,
+      "userId": 1774973504350,
+      "text": "[Mood: anxious] idk everything like i felt ki everything around me is going good except of me\n",
+      "timestamp": "2026-03-31T20:08:19.262Z",
+      "emotion": "neutral",
+      "intensity": 5,
+      "burnout_score": 30,
+      "suggestions": [
+        "Take a deep breath",
+        "Go for a short walk"
+      ],
+      "summary": "I couldn't process this entry right now, but stay mindful."
+    },
+    {
+      "id": 1774988022068,
+      "userId": 1774973504350,
+      "text": "[Mood: burned_out] exhausted with too much coding ",
+      "timestamp": "2026-03-31T20:13:42.068Z",
+      "emotion": "neutral",
+      "intensity": 5,
+      "burnout_score": 30,
+      "suggestions": [
+        "Take a deep breath",
+        "Go for a short walk"
+      ],
+      "summary": "I couldn't process this entry right now, but stay mindful."
+    },
+    {
+      "id": 1774988235710,
+      "userId": 1774988214102,
+      "text": "[Mood: anxious] idk everything feels off m unwell",
+      "timestamp": "2026-03-31T20:17:15.710Z",
+      "emotion": "neutral",
+      "intensity": 5,
+      "burnout_score": 30,
+      "suggestions": [
+        "Take a deep breath",
+        "Go for a short walk"
+      ],
+      "summary": "I couldn't process this entry right now, but stay mindful."
+    },
+    {
+      "id": 1774988466603,
+      "userId": 1774988214102,
+      "text": "[Mood: burned_out] study career\n",
+      "timestamp": "2026-03-31T20:21:06.603Z",
+      "emotion": "neutral",
+      "intensity": 5,
+      "burnout_score": 30,
+      "suggestions": [
+        "Take a deep breath",
+        "Go for a short walk"
+      ],
+      "summary": "I couldn't process this entry right now, but stay mindful."
+    },
+    {
+      "id": 1774988503493,
+      "userId": 1774988214102,
+      "text": "[Mood: neutral] nothing",
+      "timestamp": "2026-03-31T20:21:43.493Z",
+      "emotion": "neutral",
+      "intensity": 5,
+      "burnout_score": 30,
+      "suggestions": [
+        "Take a deep breath",
+        "Go for a short walk"
+      ],
+      "summary": "I couldn't process this entry right now, but stay mindful."
+    },
+    {
+      "id": 1774988619008,
+      "userId": 1774988214102,
+      "text": "[Mood: happy] feelin good",
+      "timestamp": "2026-03-31T20:23:39.008Z",
+      "emotion": "happy",
+      "intensity": 7,
+      "burnout_score": 15,
+      "summary": "You're in a positive space — hold onto what's working.",
+      "suggestions": [
+        "Note what made today good so you can recreate it.",
+        "Share your energy with someone who might need it."
+      ]
+    }
+  ]
+}
